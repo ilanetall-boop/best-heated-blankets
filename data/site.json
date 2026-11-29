@@ -490,6 +490,16 @@
       "minutes": 15,
       "date": "2026-11-28",
       "featured": true
+    },
+    {
+      "slug": "waffle-weave-queen-blankets-compared",
+      "title": "Waffle-Weave Queen Blankets: Two Takes on the Texture, and a Plain One for Contrast",
+      "description": "Two queen blankets with a waffle-textured face land at opposite ends of the price range, and the cheaper one has more heat levels. A plain flannel-and-sherpa queen in between shows what the texture is actually worth.",
+      "category": "Comparison",
+      "hero": "hero-waffle-weave-queen-blankets-compared",
+      "minutes": 15,
+      "date": "2026-11-29",
+      "featured": true
     }
   ]
 }
