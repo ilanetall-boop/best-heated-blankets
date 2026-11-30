@@ -30,6 +30,7 @@ We pulled every electric blanket and heated throw we could source from Amazon's 
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [FVERWAG Actually Sells a Fourth Queen Blanket: The One in Navy](https://best-heated-blankets.com/fverwags-fourth-queen-blanket-listing): A previous count put FVERWAG at three queen listings. A navy version with the same 5-level, 10-hour dual-zone spec turns up as a fourth, priced level with the white listing rather than the cheaper grey one.
 - [Waffle-Weave Queen Blankets: Two Takes on the Texture, and a Plain One for Contrast](https://best-heated-blankets.com/waffle-weave-queen-blankets-compared): Two queen blankets with a waffle-textured face land at opposite ends of the price range, and the cheaper one has more heat levels. A plain flannel-and-sherpa queen in between shows what the texture is actually worth.
 - [Sealy Lists the Same $110 Queen Blanket Twice, Plus One $60 Throw](https://best-heated-blankets.com/sealys-duplicate-queen-blanket-and-its-only-throw): Two Sealy queen listings share the same name, price, size and color — evidently the same blanket under two ASINs. Checked against Sealy's only throw-size option at roughly half the price.
 - [Bedsure's Three Priciest Queen Blankets: What $85 to $95 Buys](https://best-heated-blankets.com/bedsures-three-priciest-queen-blankets): Bedsure's base queen blanket runs under $60. Its three most expensive queen listings run $85 to $95 — a plain grey, a striped flannel and a box-quilted ivory — compared on what the extra money actually changes.
