@@ -510,6 +510,16 @@
       "minutes": 14,
       "date": "2026-11-30",
       "featured": true
+    },
+    {
+      "slug": "mlivrom-sells-the-same-throw-twice",
+      "title": "Mlivrom Sells the Same Throw Blanket Twice, 50 Cents Apart",
+      "description": "Mlivrom's $25.49 and $24.99 grey throws both run 8 heat levels and a 1-to-9-hour timer — functionally the same blanket listed under two separate ASINs. Checked against the brand's actual third listing, a $25.99 throw with only 5 levels and a fixed 10-hour auto-off, to see which difference is real and which is just a reorder.",
+      "category": "Honest take",
+      "hero": "hero-mlivrom-sells-the-same-throw-twice",
+      "minutes": 15,
+      "date": "2026-12-01",
+      "featured": true
     }
   ]
 }
