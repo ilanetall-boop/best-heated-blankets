@@ -520,6 +520,16 @@
       "minutes": 15,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "sealys-throw-blanket-comes-in-two-colors",
+      "title": "Sealy's $42.59 Throw Comes in Camel and Charcoal, and Its Queen Costs More Than Both Combined",
+      "description": "Sealy's heated throw is listed in camel and charcoal at the identical $42.59, both running 6 heat levels and the same auto-off range. Checked against Sealy's priciest queen blanket, which runs 10 heat levels and two independent controllers for $109.99 — more than the price of both throws added together.",
+      "category": "Comparison",
+      "hero": "hero-sealys-throw-blanket-comes-in-two-colors",
+      "minutes": 15,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
