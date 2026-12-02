@@ -244,7 +244,7 @@
     {
       "slug": "why-the-same-fverwag-blanket-has-three-listings",
       "title": "Why the Same FVERWAG Blanket Shows Up Under Three Listings",
-      "description": "Same brand, same queen dimensions, same dual control, priced from $53.97 to $64.99 across three separate ASINs. What actually differs between the listings, and what you are paying extra for.",
+      "description": "Same brand, same queen dimensions, same dual control, priced closely across three separate ASINs. What actually differs between the listings, and what you are paying extra for.",
       "category": "Honest take",
       "hero": "hero-why-the-same-fverwag-blanket-has-three-listings",
       "minutes": 14,
@@ -304,7 +304,7 @@
     {
       "slug": "best-bedsure-heated-blankets-by-size",
       "title": "Bedsure's Heated Blankets at Every Size, Compared",
-      "description": "The same six heat levels and six timer settings run through all four Bedsure sizes, from a $36.97 throw to a $76.47 dual-control queen. What actually changes at each step up, and where the jump stops being worth it.",
+      "description": "The same six heat levels and six timer settings run through all four Bedsure sizes, from the least expensive throw to the priciest dual-control queen. What actually changes at each step up, and where the jump stops being worth it.",
       "category": "Comparison",
       "hero": "hero-best-bedsure-heated-blankets-by-size",
       "minutes": 14,
@@ -324,7 +324,7 @@
     {
       "slug": "westinghouses-three-heated-throws-compared",
       "title": "Westinghouse Sells Three Heated Throws: Here's What Actually Differs",
-      "description": "All three are 50x60, all three run six heat levels, and the price spreads from $37.99 to $49.99. The fabric and the fine print on the controller are where the twelve dollars actually goes.",
+      "description": "All three are 50x60, all three run six heat levels, and the price varies modestly between them. The fabric and the fine print on the controller are where that gap actually shows up.",
       "category": "Comparison",
       "hero": "hero-westinghouses-three-heated-throws-compared",
       "minutes": 14,
@@ -444,7 +444,7 @@
     {
       "slug": "eydnas-three-queen-blankets-more-levels-for-less",
       "title": "Eydna Sells Three Queen Blankets, and the Cheapest Two Have More Heat Levels",
-      "description": "Eydna's $49.99 light-gray and white queen blankets both carry 9 heat levels and independently controlled zones. The $59.99 denim-blue version drops to 5 levels despite costing ten dollars more.",
+      "description": "Eydna's light-gray and white queen blankets both carry 9 heat levels and independently controlled zones. The denim-blue version drops to 5 levels despite costing more.",
       "category": "Honest take",
       "hero": "hero-eydnas-three-queen-blankets-more-levels-for-less",
       "minutes": 15,
@@ -473,8 +473,8 @@
     },
     {
       "slug": "bedsures-three-priciest-queen-blankets",
-      "title": "Bedsure's Three Priciest Queen Blankets: What $85 to $95 Buys",
-      "description": "Bedsure's base queen blanket runs under $60. Its three most expensive queen listings run $85 to $95 — a plain grey, a striped flannel and a box-quilted ivory — compared on what the extra money actually changes.",
+      "title": "Bedsure's Three Priciest Queen Blankets: What the Extra Money Buys",
+      "description": "Bedsure's base queen blanket runs under $60. Its three most expensive queen listings cost considerably more — a plain grey, a striped flannel and a box-quilted ivory — compared on what the extra money actually changes.",
       "category": "Comparison",
       "hero": "hero-bedsures-three-priciest-queen-blankets",
       "minutes": 15,
@@ -483,7 +483,7 @@
     },
     {
       "slug": "sealys-duplicate-queen-blanket-and-its-only-throw",
-      "title": "Sealy Lists the Same $110 Queen Blanket Twice, Plus One $60 Throw",
+      "title": "Sealy Lists the Same Queen Blanket Twice, Plus One Throw",
       "description": "Two Sealy queen listings share the same name, price, size and color — evidently the same blanket under two ASINs. Checked against Sealy's only throw-size option at roughly half the price.",
       "category": "Honest take",
       "hero": "hero-sealys-duplicate-queen-blanket-and-its-only-throw",
@@ -514,7 +514,7 @@
     {
       "slug": "mlivrom-sells-the-same-throw-twice",
       "title": "Mlivrom Sells the Same Throw Blanket Twice, 50 Cents Apart",
-      "description": "Mlivrom's $25.49 and $24.99 grey throws both run 8 heat levels and a 1-to-9-hour timer — functionally the same blanket listed under two separate ASINs. Checked against the brand's actual third listing, a $25.99 throw with only 5 levels and a fixed 10-hour auto-off, to see which difference is real and which is just a reorder.",
+      "description": "Mlivrom's grey throws run 8 heat levels and a 1-to-9-hour timer — functionally the same blanket listed under two separate ASINs at nearly the same price. Checked against the brand's actual third listing, a similarly priced throw with only 5 levels and a fixed 10-hour auto-off, to see which difference is real and which is just a reorder.",
       "category": "Honest take",
       "hero": "hero-mlivrom-sells-the-same-throw-twice",
       "minutes": 15,
@@ -523,8 +523,8 @@
     },
     {
       "slug": "sealys-throw-blanket-comes-in-two-colors",
-      "title": "Sealy's $42.59 Throw Comes in Camel and Charcoal, and Its Queen Costs More Than Both Combined",
-      "description": "Sealy's heated throw is listed in camel and charcoal at the identical $42.59, both running 6 heat levels and the same auto-off range. Checked against Sealy's priciest queen blanket, which runs 10 heat levels and two independent controllers for $109.99 — more than the price of both throws added together.",
+      "title": "Sealy's Throw Comes in Camel and Charcoal, and Its Queen Costs More Than Both Combined",
+      "description": "Sealy's heated throw is listed in camel and charcoal at an identical price, both running 6 heat levels and the same auto-off range. Checked against Sealy's priciest queen blanket, which runs 10 heat levels and two independent controllers — more than the price of both throws added together.",
       "category": "Comparison",
       "hero": "hero-sealys-throw-blanket-comes-in-two-colors",
       "minutes": 15,
