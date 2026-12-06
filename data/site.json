@@ -560,6 +560,16 @@
       "minutes": 14,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "which-heated-blankets-earned-the-good-housekeeping-seal",
+      "title": "Not Every Bedsure Blanket That Mentions Good Housekeeping Actually Says It Won",
+      "description": "Bedsure's throw states it 'earned the Good Housekeeping Seal.' Its full-size and Ribbed queen, tested in the same 2025 lab round, only say they 'ranked among the top 3' and were 'named the most stylish' — a real difference in what the listing commits to, not just a word swap.",
+      "category": "Honest take",
+      "hero": "hero-which-heated-blankets-earned-the-good-housekeeping-seal",
+      "minutes": 18,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
