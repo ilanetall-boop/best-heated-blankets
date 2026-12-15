@@ -610,6 +610,16 @@
       "minutes": 14,
       "date": "2026-12-14",
       "featured": true
+    },
+    {
+      "slug": "eastsora-also-sells-a-queen-blanket",
+      "title": "Eastsora Doesn't Just Sell Throws: Here's Its One Queen Blanket",
+      "description": "Every Eastsora listing covered so far has been a 50x60 throw. The brand also sells exactly one queen-size blanket, and it keeps the same twelve-level claim while adding a second zone the throws don't have.",
+      "category": "Comparison",
+      "hero": "hero-eastsora-also-sells-a-queen-blanket",
+      "minutes": 15,
+      "date": "2026-12-15",
+      "featured": true
     }
   ]
 }
