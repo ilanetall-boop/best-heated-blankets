@@ -620,6 +620,16 @@
       "minutes": 15,
       "date": "2026-12-15",
       "featured": true
+    },
+    {
+      "slug": "three-heated-blankets-actually-state-their-temperature",
+      "title": "Actually, Three Heated Blankets State Their Temperature, Not Just One",
+      "description": "An earlier count found a single listing willing to print a Fahrenheit number instead of a level count. Two more turn up stating their own ranges, which makes the one-off look more like a pattern worth checking for.",
+      "category": "Honest take",
+      "hero": "hero-three-heated-blankets-actually-state-their-temperature",
+      "minutes": 17,
+      "date": "2026-12-16",
+      "featured": true
     }
   ]
 }
