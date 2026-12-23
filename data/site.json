@@ -693,6 +693,16 @@
       "minutes": 15,
       "date": "2026-12-22",
       "featured": true
+    },
+    {
+      "slug": "best-programmable-throw-blankets",
+      "title": "The Best Programmable Throw Blankets",
+      "description": "Set the heat level and the run time in advance instead of just picking a number on a dial — three throws with genuinely multi-stage digital controllers.",
+      "category": "Roundup",
+      "hero": "hero-best-programmable-throw-blankets",
+      "minutes": 14,
+      "date": "2026-12-23",
+      "featured": true
     }
   ]
 }
