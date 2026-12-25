@@ -713,6 +713,16 @@
       "minutes": 16,
       "date": "2026-12-24",
       "featured": true
+    },
+    {
+      "slug": "name-brand-vs-no-name-heated-blankets",
+      "title": "Name-Brand vs. No-Name Heated Blankets: Is Sunbeam or Westinghouse Worth More?",
+      "description": "A handful of recognizable appliance brands sell heated blankets alongside dozens of Amazon-native names most people have never heard of. What the name-brand premium actually buys.",
+      "category": "Comparison",
+      "hero": "hero-name-brand-vs-no-name-heated-blankets",
+      "minutes": 17,
+      "date": "2026-12-25",
+      "featured": true
     }
   ]
 }
