@@ -723,6 +723,16 @@
       "minutes": 17,
       "date": "2026-12-25",
       "featured": true
+    },
+    {
+      "slug": "is-an-actual-heated-mattress-pad-better-than-a-blanket",
+      "title": "Checking an Actual Heated Mattress Pad Against a Heated Blanket, Not Just the Idea of One",
+      "description": "An earlier comparison on this site pitted a throw against the concept of an under-body pad without a real pad product. Bedsure sells both a mattress pad and a blanket at queen size, which makes the comparison possible with real specifications on both sides.",
+      "category": "Comparison",
+      "hero": "hero-is-an-actual-heated-mattress-pad-better-than-a-blanket",
+      "minutes": 16,
+      "date": "2026-12-26",
+      "featured": true
     }
   ]
 }
