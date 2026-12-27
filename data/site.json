@@ -733,6 +733,16 @@
       "minutes": 16,
       "date": "2026-12-26",
       "featured": true
+    },
+    {
+      "slug": "a-12-volt-heated-blanket-built-for-the-car",
+      "title": "There's a 12-Volt Heated Blanket in the Catalog. It's Not Interchangeable With the Rest.",
+      "description": "Every other blanket here plugs into a wall outlet. One is built to run off a vehicle's 12-volt socket instead, checked against two standard plug-in throws to see exactly where the two stop being comparable.",
+      "category": "Buying guide",
+      "hero": "hero-a-12-volt-heated-blanket-built-for-the-car",
+      "minutes": 14,
+      "date": "2026-12-27",
+      "featured": true
     }
   ]
 }
