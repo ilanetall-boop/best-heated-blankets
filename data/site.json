@@ -753,6 +753,16 @@
       "minutes": 15,
       "date": "2026-12-28",
       "featured": true
+    },
+    {
+      "slug": "best-heated-blankets-60-to-100",
+      "title": "The Best Heated Blankets Between $60 and $100",
+      "description": "The step up from the under-$30 tier: more heat levels, longer auto-off windows, and name-recognizable brands that do not show up in the cheapest bin.",
+      "category": "Budget picks",
+      "hero": "hero-best-heated-blankets-60-to-100",
+      "minutes": 14,
+      "date": "2026-12-29",
+      "featured": true
     }
   ]
 }
