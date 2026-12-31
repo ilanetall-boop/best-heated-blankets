@@ -773,6 +773,16 @@
       "minutes": 15,
       "date": "2026-12-30",
       "featured": true
+    },
+    {
+      "slug": "heated-blanket-vs-space-heater-which-warms-a-room-cheaper",
+      "title": "Heated Blanket vs. Space Heater: Which Actually Makes Sense for You",
+      "description": "One heats you, the other heats the room. Why that difference, not the price tag, is what should decide this.",
+      "category": "Comparison",
+      "hero": "hero-heated-blanket-vs-space-heater-which-warms-a-room-cheaper",
+      "minutes": 16,
+      "date": "2026-12-31",
+      "featured": true
     }
   ]
 }
