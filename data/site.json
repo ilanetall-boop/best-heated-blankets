@@ -783,6 +783,16 @@
       "minutes": 16,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "heated-blanket-vs-weighted-blanket-which-do-you-need",
+      "title": "Heated Blanket vs. Weighted Blanket: Which One Actually Solves Your Problem",
+      "description": "These two get compared constantly even though they solve different problems: one brings warmth, the other brings pressure. Which to buy first if you can only pick one.",
+      "category": "Comparison",
+      "hero": "hero-heated-blanket-vs-weighted-blanket-which-do-you-need",
+      "minutes": 13,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
