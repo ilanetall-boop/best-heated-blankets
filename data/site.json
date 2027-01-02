@@ -793,6 +793,16 @@
       "minutes": 13,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "are-heated-blankets-safe-to-use-during-pregnancy",
+      "title": "Are Heated Blankets Safe to Use During Pregnancy?",
+      "description": "General safety information, not medical advice: what manufacturer guidance actually says about core body temperature, low settings and unattended use, and the features that matter if a doctor has cleared cautious use.",
+      "category": "Honest take",
+      "hero": "hero-are-heated-blankets-safe-to-use-during-pregnancy",
+      "minutes": 16,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
